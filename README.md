@@ -1,16 +1,13 @@
-## Hi there 👋
+[![Nico Álvarez · Ingeniería de software](assets/banner.png)](https://nicoabgv.github.io/)
 
-<!--
-**nicoabgv/nicoabgv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Trabajo en productos web y móviles, desde el diseño y el desarrollo hasta el despliegue. Me interesan las aplicaciones de IA que resuelven tareas concretas y el software que simplifica el trabajo diario.
 
-Here are some ideas to get you started:
+## Proyectos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Proyecto | Qué hace |
+| --- | --- |
+| [Ponme](https://ponme.es/) | Estilista con IA que propone looks con la ropa que ya tienes y te ayuda a planificar qué ponerte. |
+| [YaSolutions](https://yasolutions.es/) | Software para hostelería y empresas, desde cartas digitales y reservas hasta pedidos y gestión comercial. |
+| [Spotify Reader](https://github.com/nicoabgv/Spotify-Reader) | Herramienta en Python para explorar tu historial de escucha con estadísticas y gráficos. |
+
+[Ver mi portfolio y contactar](https://nicoabgv.github.io/)
